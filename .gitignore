@@ -1,0 +1,14 @@
+.venv/
+__pycache__/
+*.pyc
+build/
+dist/
+*.spec
+corpus_png/
+glyph_components/
+glyph_svg/
+glyphs/
+ufo_fonts/
+maps/
+yi_project_data/
+*.log
